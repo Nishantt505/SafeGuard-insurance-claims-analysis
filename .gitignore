@@ -1,0 +1,14 @@
+# Raw and cleaned data (contain phone numbers and dates of birth)
+Data/*.csv
+Outputs/cleaned_data.csv
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Environments and OS files
+.venv/
+venv/
+.DS_Store
+Thumbs.db
